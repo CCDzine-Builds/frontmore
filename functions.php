@@ -7,7 +7,7 @@
  * @package    Front_More
  * @subpackage Functions
  * @since      1.0.0
- * @link       https://github.com/ControlledChaos/frontmore
+ * @link       https://github.com/CCDzine-Builds/frontmore
  */
 
 namespace FrontMore;
